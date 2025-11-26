@@ -1,0 +1,335 @@
+body {
+    margin: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: #fac3d7;
+    height: 135px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0px 0px 30px #88586a;
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+    padding-left: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: #ea9ab9;
+    font-size: 25px;
+}
+
+a:hover {
+    color: #fc6fae;
+    filter: drop-shadow(0 0 1px #ffe7f2);
+}
+
+.nav-link {
+    padding-right: 20px;
+}
+
+/* 🩷 MENÚ PRINCIPAL */
+.nav-menu {
+    width: 100%;
+    display: flex;
+    justify-content: center; /* centrado horizontal */
+    margin-top: 50px;
+}
+
+.menu-horizontal {
+    background-color: rgba(250, 205, 246, 0.651);
+    display: flex;
+    justify-content: space-around; /* reparte horizontalmente */
+    align-items: center;
+    width: 400px; /* ancho más controlado */
+    border-radius: 10px;
+    box-shadow: 1px 1px 40px rgb(158, 0, 66);
+    overflow: visible; /* deja ver los submenús */
+    text-align: center;
+    list-style: none;
+}
+
+/* SUBMENÚS */
+.menu-horizontal li {
+    position: relative;
+}
+
+.menu-horizontal li a {
+    display: block;
+    padding: 15px 20px;
+}
+
+.menu-vertical {
+    background-color: rgba(247, 207, 225, 0.486);
+    border-radius: 10px;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    padding: 5px 0;
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    filter: drop-shadow(10px 10px 20px rgb(255, 97, 189));
+    animation: fadeIn 0.3s ease-in-out; /* animación */
+    list-style: none;
+}
+
+.menu-horizontal li:hover .menu-vertical {
+    display: block;
+}
+
+/* ANIMACIÓN SUAVE */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* CONTENIDO CENTRAL */
+.content {
+    background-color: #ff2a7828;
+    display: flex;
+    margin: 0 auto;
+    max-width: 400px;
+    height: 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(253, 12, 144, 0.521);
+    justify-content: space-between;
+    text-align: center;
+    font-size: 25px;
+    align-items: center;
+    margin-top: 400px;
+    list-style: none;
+}
+
+h2 {
+    color: #ea9ab9;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.gif1 {
+    height: 100%;
+}
+
+
+
+
+/* PRESENTACIÓN */
+.presentacion1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 100px auto;
+    width: 80%;
+    max-width: 1200px;
+    min-height: 400px;
+    flex-wrap: wrap; /* evita que se deforme cuando se achica la pantalla */
+    box-sizing: border-box;
+}
+
+.box1-presentacion1 {
+    flex: 1 1 300px; /* ancho mínimo 300px, crece hasta la mitad del contenedor */
+    max-width: 500px;
+    filter: drop-shadow(0px 0px 30px rgb(255, 73, 164));
+}
+
+.box1-presentacion1 img {
+    width: 80%;
+    height: auto; /* mantiene proporción original */
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.box2-presentacion1 {
+    flex: 1 1 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hijo-presentacion1 {
+    background-color: rgba(230, 146, 233, 0.11);
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    filter: drop-shadow(0px 0px 30px rgb(255, 10, 161));
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: justify;
+    box-sizing: border-box;
+}
+
+/*CHAT*/
+
+.chat{
+    margin: 100px auto;
+    width: 60%;
+    height: 5px;
+}
+.chat img{
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    filter: drop-shadow(0 0 40px pink);
+}
+
+.boton{
+    background-color: #fc6fae;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    width: 150px;
+    height: 50px;
+    border-radius: 15px;
+    filter: drop-shadow(0 0 20px rgb(136, 4, 96));
+}
+.link_boton{
+    color: black;
+    font-size: 15px;
+}
+
+.boton:hover{
+    background-color: rgb(245, 164, 211);
+    filter: drop-shadow(0 0 20px rgb(247, 0, 255));
+    transition: 1s;
+}
+
+
+.logos{
+    position: fixed;
+    margin-left: 94%;
+    top: 65%;
+
+
+}
+.logos img{
+
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+}
+.logos img:hover{
+    filter: drop-shadow(0 0 20px rgb(211, 2, 166));
+    transition: 1s;
+}
+
+
+/* CARRUSEL */
+
+
+.carrusel-container {
+    width: 100%;
+    margin: 300px auto;
+    text-align: center;
+}
+
+.titulo-carrusel {
+    color: #ea9ab9;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.carrusel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px;
+    scroll-behavior: smooth;
+    scrollbar-width: thin; /* Firefox */
+}
+
+.carrusel::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carrusel::-webkit-scrollbar-thumb {
+    background: #f6a4c6;
+    border-radius: 10px;
+}
+
+.item {
+    min-width: 200px;
+    height: 250px;
+    border-radius: 15px;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 0 20px rgba(255, 50, 150, 0.4);
+}
+
+.item img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.item img:hover{
+    filter: drop-shadow(0 0 10px rgb(0, 255, 98));
+    transition: 0.5s;
+    width: 104;
+    height: 103%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Ajuste responsive */
+@media (max-width: 900px) {
+    .presentacion1 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .box2-presentacion1 {
+        margin-top: 20px;
+    }
+
+    .hijo-presentacion1 {
+        margin: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column; /* logo arriba, menú abajo */
+    text-align: center;
+  }
+
+}
+
+
+/* PIE */
+footer {
+    background-color: #fac3d786;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 80px;
+    position: absolute;
+    top: 100;
+    box-shadow: 0 0 50px rgba(158, 0, 66, 0.945);
+}
+.textFooter{
+    margin-left: 20px;
+}
+.textFooter2{
+    margin-right: 20px;
+}
