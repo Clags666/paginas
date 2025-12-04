@@ -280,6 +280,70 @@ h2 {
 }
 
 
+/* ===========================
+   FIX MENU MOBILE
+   =========================== */
+@media screen and (max-width: 768px) {
+
+    /* El botón hamburguesa debe quedar debajo del header */
+    #menu-toggle {
+        display: block;
+        width: 90%;
+        margin: 15px auto;
+        text-align: center;
+        background-color: #f8b6e9;
+        padding: 12px;
+        font-size: 22px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    /* El menú debe ocupar el 100% del ancho en móvil */
+    .menu-horizontal {
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px 0;
+        background-color: #ffc9f7;
+        border-radius: 12px;
+    }
+
+    .menu-horizontal.show {
+        display: flex;
+    }
+
+    /* Cada elemento del menú debe alinearse a la izquierda */
+    .menu-horizontal > li {
+        width: 100%;
+        padding: 12px 20px;
+        text-align: left;
+        position: relative;
+    }
+
+    /* Submenús */
+    .menu-vertical {
+        display: none;
+        background-color: #ffe4fb;
+        padding: 10px;
+        border-radius: 10px;
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    /* Cuando se presiona un item */
+    .menu-horizontal li.active .menu-vertical {
+        display: block;
+        position: static;
+    }
+
+    /* Links más grandes y cómodos */
+    .menu-horizontal a {
+        display: block;
+        font-size: 18px;
+        padding: 10px 0;
+    }
+}
 
 
 
@@ -333,3 +397,4 @@ footer {
 .textFooter2{
     margin-right: 20px;
 }
+
