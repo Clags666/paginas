@@ -280,70 +280,41 @@ h2 {
 }
 
 
-/* ===========================
-   FIX MENU MOBILE
-   =========================== */
-@media screen and (max-width: 768px) {
+/* 📱 FIX COMPLETO PARA MENÚ EN CELULAR */
+@media (max-width: 768px) {
 
-    /* El botón hamburguesa debe quedar debajo del header */
-    #menu-toggle {
-        display: block;
-        width: 90%;
-        margin: 15px auto;
-        text-align: center;
-        background-color: #f8b6e9;
-        padding: 12px;
-        font-size: 22px;
-        border-radius: 10px;
-        cursor: pointer;
-    }
-
-    /* El menú debe ocupar el 100% del ancho en móvil */
-    .menu-horizontal {
+    /* Menú centrado y adaptado */
+    .nav-menu {
+        margin-top: 20px;
         width: 100%;
-        display: none;
-        flex-direction: column;
-        gap: 5px;
-        padding: 10px 0;
-        background-color: #ffc9f7;
-        border-radius: 12px;
-    }
-
-    .menu-horizontal.show {
         display: flex;
+        justify-content: center;
     }
 
-    /* Cada elemento del menú debe alinearse a la izquierda */
-    .menu-horizontal > li {
-        width: 100%;
-        padding: 12px 20px;
-        text-align: left;
-        position: relative;
-    }
-
-    /* Submenús */
-    .menu-vertical {
-        display: none;
-        background-color: #ffe4fb;
+    .menu-horizontal {
+        width: 90% !important;      /* se adapta al celular */
+        flex-direction: column;      /* uno debajo del otro */
         padding: 10px;
-        border-radius: 10px;
+        gap: 10px;
+    }
+
+    .menu-horizontal li a {
+        padding: 10px 0;
+        font-size: 18px;
+    }
+
+    /* Submenús dentro del flujo para evitar que se “desplacen” */
+    .menu-vertical {
+        position: static !important;
         width: 100%;
         margin-top: 8px;
+        animation: none;
+        text-align: center;
+        display: none;
     }
 
-    /* Cuando se presiona un item */
-    .menu-horizontal li.active .menu-vertical {
-        display: block;
-        position: static;
-    }
-
-    /* Links más grandes y cómodos */
-    .menu-horizontal a {
-        display: block;
-        font-size: 18px;
-        padding: 10px 0;
-    }
-}
+    /* Mostrar el submenú al tocar */
+    .m
 
 
 
@@ -397,4 +368,5 @@ footer {
 .textFooter2{
     margin-right: 20px;
 }
+
 
